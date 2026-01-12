@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "Todo.API.Controllers.TodoTaskController",
+    "Method": "Create",
+    "RelativePath": "api/TodoTask",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "todo",
+        "Type": "Todo.Domain.Entities.TodoTask",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Todo.API.Controllers.TodoTaskController",
+    "Method": "GetAll",
+    "RelativePath": "api/TodoTask",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

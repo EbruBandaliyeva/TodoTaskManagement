@@ -1,0 +1,11 @@
+C:\Users\ebrub\source\repos\Todo-TaskManagementApi\Core\Todo.Application\bin\Debug\net10.0\Todo.Application.deps.json
+C:\Users\ebrub\source\repos\Todo-TaskManagementApi\Core\Todo.Application\bin\Debug\net10.0\Todo.Application.dll
+C:\Users\ebrub\source\repos\Todo-TaskManagementApi\Core\Todo.Application\bin\Debug\net10.0\Todo.Application.pdb
+C:\Users\ebrub\source\repos\Todo-TaskManagementApi\Core\Todo.Application\obj\Debug\net10.0\Todo.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ebrub\source\repos\Todo-TaskManagementApi\Core\Todo.Application\obj\Debug\net10.0\Todo.Application.AssemblyInfoInputs.cache
+C:\Users\ebrub\source\repos\Todo-TaskManagementApi\Core\Todo.Application\obj\Debug\net10.0\Todo.Application.AssemblyInfo.cs
+C:\Users\ebrub\source\repos\Todo-TaskManagementApi\Core\Todo.Application\obj\Debug\net10.0\Todo.Application.csproj.CoreCompileInputs.cache
+C:\Users\ebrub\source\repos\Todo-TaskManagementApi\Core\Todo.Application\obj\Debug\net10.0\Todo.Application.dll
+C:\Users\ebrub\source\repos\Todo-TaskManagementApi\Core\Todo.Application\obj\Debug\net10.0\refint\Todo.Application.dll
+C:\Users\ebrub\source\repos\Todo-TaskManagementApi\Core\Todo.Application\obj\Debug\net10.0\Todo.Application.pdb
+C:\Users\ebrub\source\repos\Todo-TaskManagementApi\Core\Todo.Application\obj\Debug\net10.0\ref\Todo.Application.dll

@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/Todo.Application/Todo.Application.csproj" />
+    <Project Path="Core/Todo.Domain/Todo.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/Todo.Persistance/Todo.Persistance.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/Todo.API/Todo.API.csproj" />
+  </Folder>
+</Solution>
